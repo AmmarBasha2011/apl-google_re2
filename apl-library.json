@@ -1,0 +1,20 @@
+{
+  "name": "google_re2",
+  "package": "google-re2",
+  "version": "1.0.0",
+  "title": "مكتبة google_re2 — مكتبة re2 للغة APL للغة APL",
+  "description": "مكتبة re2 للغة APL. كلمات عربية للغة APL تلف حزمة re2.",
+  "entry": "google_re2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-re2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_re2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_re2"
+}
