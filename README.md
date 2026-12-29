@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة google_re2 للغة APL
 
 مكتبة re2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `re2`.
